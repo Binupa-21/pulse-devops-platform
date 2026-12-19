@@ -1,0 +1,24 @@
+# Environments & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Terraform (NEVER commit state or local provider caches)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
